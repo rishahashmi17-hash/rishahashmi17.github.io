@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risha Hashmi - UI/UX Designer & Digital Marketer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #6366f1;
+            --secondary-color: #8b5cf6;
+            --accent-color: #ec4899;
+            --dark-color: #1f2937;
+            --light-color: #f9fafb;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .skill-bar {
+            transition: width 2s ease-in-out;
+        }
+        
+        .nav-active {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-gray-800">
+                    <span class="text-indigo-600">R</span>isha<span class="text-purple-600">H</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-indigo-600 transition-colors nav-active">Home</a>
+                    <a href="#about" class="hover:text-indigo-600 transition-colors">About</a>
+                    <a href="#services" class="hover:text-indigo-600 transition-colors">Services</a>
+                    <a href="#portfolio" class="hover:text-indigo-600 transition-colors">Portfolio</a>
+                    <a href="#skills" class="hover:text-indigo-600 transition-colors">Skills</a>
+                    <a href="#contact" class="hover:text-indigo-600 transition-colors">Contact</a>
+                </div>
+                
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-gray-600 hover:text-indigo-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="#home" class="block py-2 hover:text-indigo-600 nav-active">Home</a>
+                <a href="#about" class="block py-2 hover:text-indigo-600">About</a>
+                <a href="#services" class="block py-2 hover:text-indigo-600">Services</a>
+                <a href="#portfolio" class="block py-2 hover:text-indigo-600">Portfolio</a>
+                <a href="#skills" class="block py-2 hover:text-indigo-600">Skills</a>
+                <a href="#contact" class="block py-2 hover:text-indigo-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 pb-16 gradient-bg text-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">Risha Hashmi</h1>
+                    <h2 class="text-xl md:text-2xl mb-8 opacity-90">UI/UX Designer & Digital Marketing Specialist</h2>
+                    <p class="text-lg mb-8 opacity-80">Creating beautiful, functional designs that drive business growth and enhance user experiences across digital platforms.</p>
+                    <div class="flex space-x-4">
+                        <a href="#portfolio" class="bg-white text-indigo-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">View My Work</a>
+                        <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-indigo-600 transition-colors">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative">
+                        <div class="w-80 h-80 bg-white/10 rounded-full absolute -top-4 -left-4 animate-pulse"></div>
+                        <div class="w-80 h-80 bg-white/5 rounded-full absolute -bottom-4 -right-4 animate-pulse delay-1000"></div>
+                        <img src="assets/profile_pic.png" alt="Professional portrait of Risha Hashmi, a UI/UX designer and digital marketer with a modern, creative style" class="relative z-10 rounded-2xl shadow-2xl w-full max-w-md" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16">About Me</h2>
+            
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9cb2e984-916e-4ba0-aa36-ae3dc53c7724.png" alt="Risha Hashmi working at her modern design studio with multiple screens showing UX design projects" class="rounded-2xl shadow-lg w-full" />
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-semibold mb-6">Crafting Digital Experiences That Matter</h3>
+                    <p class="text-gray-600 mb-6">With over 5 years of experience in the digital design and marketing space, I specialize in creating user-centered designs that not only look beautiful but also drive measurable business results.</p>
+                    
+                    <p class="text-gray-600 mb-8">My approach combines creative design thinking with data-driven marketing strategies to deliver solutions that resonate with users and achieve business objectives.</p>
+                    
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="flex items-center">
+                            <div class="bg-indigo-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-palette text-indigo-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">UI/UX Design</h4>
+                                <p class="text-sm text-gray-600">User-centric solutions</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-chart-line text-purple-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Digital Marketing</h4>
+                                <p class="text-sm text-gray-600">Growth strategies</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-pink-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-mobile-alt text-pink-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Responsive Design</h4>
+                                <p class="text-sm text-gray-600">Mobile-first approach</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-analytics text-blue-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Analytics</h4>
+                                <p class="text-sm text-gray-600">Data-driven decisions</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="bg-indigo-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-indigo-700 transition-colors inline-flex items-center">
+                        Let's Work Together
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">My Services</h2>
+            <p class="text-gray-600 text-center mb-16 max-w-2xl mx-auto">I offer comprehensive digital solutions that combine creative design with strategic marketing to help businesses thrive online.</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md card-hover">
+                    <div class="bg-indigo-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i class="fas fa-pencil-ruler text-indigo-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">UI/UX Design</h3>
+                    <p class="text-gray-600 mb-6">Creating intuitive, engaging user experiences with beautiful interfaces that drive conversion and user satisfaction.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check text-indigo-600 mr-2"></i> User Research</li>
+                        <li class="flex items-center"><i class="fas fa-check text-indigo-600 mr-2"></i> Wireframing</li>
+                        <li class="flex items-center"><i class="fas fa-check text-indigo-600 mr-2"></i> Prototyping</li>
+                        <li class="flex items-center"><i class="fas fa-check text-indigo-600 mr-2"></i> UI Design</li>
+                    </ul>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md card-hover">
+                    <div class="bg-purple-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i class="fas fa-bullhorn text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Digital Marketing</h3>
+                    <p class="text-gray-600 mb-6">Strategic marketing campaigns that increase brand visibility, drive traffic, and generate qualified leads.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check text-purple-600 mr-2"></i> SEO Optimization</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-600 mr-2"></i> Social Media Marketing</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-600 mr-2"></i> Content Strategy</li>
+                        <li class="flex items-center"><i class="fas fa-check text-purple-600 mr-2"></i> Analytics & Reporting</li>
+                    </ul>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md card-hover">
+                    <div class="bg-pink-100 p-4 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i class="fas fa-laptop-code text-pink-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Web Development</h3>
+                    <p class="text-gray-600 mb-6">Building responsive, high-performance websites that provide exceptional user experiences across all devices.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check text-pink-600 mr-2"></i> Responsive Design</li>
+                        <li class="flex items-center"><i class="fas fa-check text-pink-600 mr-2"></i> Frontend Development</li>
+                        <li class="flex items-center"><i class="fas fa-check text-pink-600 mr-2"></i> Performance Optimization</li>
+                        <li class="flex items-center"><i class="fas fa-check text-pink-600 mr-2"></i> Cross-browser Testing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">My Portfolio</h2>
+            <p class="text-gray-600 text-center mb-16 max-w-2xl mx-auto">A selection of projects that showcase my expertise in UI/UX design and digital marketing strategies.</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="portfolio-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e220670f-3f6b-49b7-b795-93e4bf0120c4.png" alt="Modern e-commerce website design with clean product displays and intuitive navigation interface" class="w-full h-64 object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">E-Commerce Redesign</h3>
+                        <p class="text-gray-600 mb-4">Complete UX overhaul for online retail store resulting in 35% conversion increase.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full">UI Design</span>
+                            <span class="bg-purple-100 text-purple-800 text-sm px-3 py-1 rounded-full">UX Research</span>
+                        </div>
+                        <a href="#" class="text-indigo-600 font-semibold hover:text-indigo-800">View Project →</a>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="portfolio-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ea29cf3c-163f-4398-96a4-9dd663c4478b.png" alt="Mobile app interface for fitness tracking with clean metrics dashboard and activity progress charts" class="w-full h-64 object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Fitness App UI</h3>
+                        <p class="text-gray-600 mb-4">Mobile application design for health tracking with intuitive workout planning features.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full">Mobile Design</span>
+                            <span class="bg-pink-100 text-pink-800 text-sm px-3 py-1 rounded-full">App Development</span>
+                        </div>
+                        <a href="#" class="text-indigo-600 font-semibold hover:text-indigo-800">View Project →</a>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="portfolio-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/35b10251-9f0e-42bf-93e5-989665071b43.png" alt="Corporate branding package including logo design, stationery, and brand guidelines document" class="w-full h-64 object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Brand Identity Package</h3>
+                        <p class="text-gray-600 mb-4">Comprehensive branding solution including logo, guidelines, and marketing materials.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-100 text-purple-800 text-sm px-3 py-1 rounded-full">Branding</span>
+                            <span class="bg-blue-100 text-blue-800 text-sm px-3 py-1 rounded-full">Marketing</span>
+                        </div>
+                        <a href="#" class="text-indigo-600 font-semibold hover:text-indigo-800">View Project →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="bg-indigo-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-indigo-700 transition-colors inline-flex items-center">
+                    View All Projects
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16">Skills & Expertise</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-8">Design Skills</h3>
+                    
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-semibold">UI/UX Design</span>
+                                <span class="text-indigo-600 font-semibold">95%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-indigo-600 h-3 rounded-full skill-bar" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-semibold">Wireframing</span>
+                                <span class="text-indigo-600 font-semibold">90%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-indigo-600 h-3 rounded-full skill-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-semibold">Prototyping</span>
+                                <span class="text-indigo-600 font-semibold">88%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-indigo-600 h-3 rounded-full skill-bar" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-semibold">Brand Identity</span>
+                                <span class="text-indigo-600 font-semibold">92%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-indigo-600 h-3 rounded-full skill-bar" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-semibold mb-8">Technical & Marketing Skills</h3>
+                    
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-semibold">HTML/CSS</span>
+                                <span class="text-purple-600 font-semibold">85%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-purple-600 h-3 rounded-full skill-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-semibold">SEO Optimization</span>
+                                <span class="text-purple-600 font-semibold">88%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-purple-600 h-3 rounded-full skill-bar" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-semibold">Social Media Marketing</span>
+                                <span class="text-purple-600 font-semibold">90%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-purple-600 h-3 rounded-full skill-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="
